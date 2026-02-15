@@ -1,0 +1,32 @@
+{
+  "id": "combat-tracker-enhanced",
+  "title": "Combat Tracker Enhanced",
+  "description": "Enhancements to the Foundry VTT combat tracker, including group initiative for NPCs and inline initiative editing.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "12"
+  },
+  "authors": [
+    {
+      "name": "Author Name"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/combat-tracker-enhanced.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "socket": false,
+  "url": "",
+  "manifest": "",
+  "download": ""
+}

@@ -1,0 +1,36 @@
+/**
+ * Combat Tracker Enhanced - Styles
+ */
+
+/* Inline Initiative Input */
+.cte-initiative-input {
+  width: 36px;
+  height: 24px;
+  padding: 2px 4px;
+  border: 1px solid #7a7971;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #f0f0e0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.cte-initiative-input:focus {
+  outline: none;
+  border-color: #ff6400;
+  box-shadow: 0 0 4px rgba(255, 100, 0, 0.5);
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.cte-initiative-input::placeholder {
+  color: #7a7971;
+  font-weight: normal;
+}
+
+/* Ensure the initiative area has proper sizing */
+.combatant .token-initiative {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

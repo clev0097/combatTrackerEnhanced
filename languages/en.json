@@ -1,0 +1,14 @@
+{
+  "combat-tracker-enhanced": {
+    "settings": {
+      "groupInitiative": {
+        "name": "Group NPC Initiative",
+        "hint": "When rolling initiative for NPCs, creatures of the same type will share the same initiative roll."
+      },
+      "inlineInitiative": {
+        "name": "Inline Initiative Input",
+        "hint": "Replace initiative roll buttons with editable input fields for quick manual entry."
+      }
+    }
+  }
+}
