@@ -31,10 +31,13 @@ Hooks.once("init", () => {
 Hooks.once("ready", () => {
   console.log(`${MODULE_ID} | Combat Tracker Enhanced is ready`);
 
-  // Wrap the Combat.rollNPC method to implement group initiative
-  const originalRollNPC = Combat.prototype.rollNPC;
+  // Get the actual Combat class used by the system (e.g., Combat5e for dnd5e)
+  const CombatClass = CONFIG.Combat.documentClass;
 
-  Combat.prototype.rollNPC = async function (options = {}) {
+  // Wrap the Combat.rollNPC method to implement group initiative
+  const originalRollNPC = CombatClass.prototype.rollNPC;
+
+  CombatClass.prototype.rollNPC = async function (options = {}) {
     const groupInitiative = game.settings.get(MODULE_ID, "groupInitiative");
 
     if (!groupInitiative) {
